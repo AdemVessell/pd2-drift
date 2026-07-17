@@ -1,0 +1,5 @@
+.DS_Store
+compare/
+*.log
+.idea/
+.vscode/
